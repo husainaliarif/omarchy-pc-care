@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.husainaliarif.pc-care",
+  "name": "PC Care",
+  "version": "1.0.0",
+  "author": "husainaliarif",
+  "license": "MIT",
+  "description": "Clean caches, see what uses your storage, uninstall apps, and manage startup and running apps from the bar.",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "PC Care",
+    "description": "Clean caches, see what uses your storage, and manage your apps",
+    "category": "Utilities",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
