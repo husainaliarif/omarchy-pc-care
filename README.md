@@ -82,7 +82,7 @@ Open apps and the memory each uses. **Close** asks an app's windows to close, so
 
 ## Dependencies
 
-Bash, coreutils, findutils, gawk, procps-ng, jq and pacman, plus polkit and pacman-contrib for old app packages. Omarchy already has them all.
+Omarchy with Hyprland and systemd. Bash, coreutils, findutils, gawk, procps-ng, jq and pacman, plus polkit and pacman-contrib for old app packages. Omarchy already has them all.
 
 ## Remove
 
